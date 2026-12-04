@@ -16,102 +16,6 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:e29392b682c8e488b3a40c65d873bb9946e67fe3a99d664691952bc243cb4d8c"
-    cpe = "cpe:2.3:a:nginx:nginx:1.31.8:*:*:*:*:*:*:*"
-    deprecation_date = "2027-04-30T00:00:00Z"
-    id = "nginx"
-    licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
-    name = "Nginx Server"
-    os = "linux"
-    purl = "pkg:generic/nginx@1.31.8?checksum=0652b760b3b772d2ec17b47c2fc15d9a95e6fe35cd5b877eadc1a62d9bc75af1&download_url=https://nginx.org/download/nginx-1.31.8.tar.gz"
-    source = "https://nginx.org/download/nginx-1.31.8.tar.gz"
-    source-checksum = "sha256:0652b760b3b772d2ec17b47c2fc15d9a95e6fe35cd5b877eadc1a62d9bc75af1"
-    stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/nginx/nginx_1.31.8_linux_amd64_jammy_e29392b6.tgz"
-    version = "1.31.8"
-
-  [[metadata.dependencies]]
-    arch = "arm64"
-    checksum = "sha256:79e2e3a40a593dcf962d606774725c1c79153fcd70d17d42d93859a036a88866"
-    cpe = "cpe:2.3:a:nginx:nginx:1.31.8:*:*:*:*:*:*:*"
-    deprecation_date = "2027-04-30T00:00:00Z"
-    id = "nginx"
-    licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
-    name = "Nginx Server"
-    os = "linux"
-    purl = "pkg:generic/nginx@1.31.8?checksum=0652b760b3b772d2ec17b47c2fc15d9a95e6fe35cd5b877eadc1a62d9bc75af1&download_url=https://nginx.org/download/nginx-1.31.8.tar.gz"
-    source = "https://nginx.org/download/nginx-1.31.8.tar.gz"
-    source-checksum = "sha256:0652b760b3b772d2ec17b47c2fc15d9a95e6fe35cd5b877eadc1a62d9bc75af1"
-    stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/nginx/nginx_1.31.8_linux_arm64_jammy_79e2e3a4.tgz"
-    version = "1.31.8"
-
-  [[metadata.dependencies]]
-    arch = "amd64"
-    checksum = "sha256:20082a88a5465de3067107ad5c84c370a1947ba5f0cc9a54420af5102f123459"
-    cpe = "cpe:2.3:a:nginx:nginx:1.31.8:*:*:*:*:*:*:*"
-    deprecation_date = "2027-04-30T00:00:00Z"
-    id = "nginx"
-    licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
-    name = "Nginx Server"
-    os = "linux"
-    purl = "pkg:generic/nginx@1.31.8?checksum=0652b760b3b772d2ec17b47c2fc15d9a95e6fe35cd5b877eadc1a62d9bc75af1&download_url=https://nginx.org/download/nginx-1.31.8.tar.gz"
-    source = "https://nginx.org/download/nginx-1.31.8.tar.gz"
-    source-checksum = "sha256:0652b760b3b772d2ec17b47c2fc15d9a95e6fe35cd5b877eadc1a62d9bc75af1"
-    stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/nginx/nginx_1.31.8_linux_amd64_noble_20082a88.tgz"
-    version = "1.31.8"
-
-  [[metadata.dependencies]]
-    arch = "arm64"
-    checksum = "sha256:0d25f30261d960016b625d0cb50defb243a301eddbdcfa8efccb5a3ac347274b"
-    cpe = "cpe:2.3:a:nginx:nginx:1.31.8:*:*:*:*:*:*:*"
-    deprecation_date = "2027-04-30T00:00:00Z"
-    id = "nginx"
-    licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
-    name = "Nginx Server"
-    os = "linux"
-    purl = "pkg:generic/nginx@1.31.8?checksum=0652b760b3b772d2ec17b47c2fc15d9a95e6fe35cd5b877eadc1a62d9bc75af1&download_url=https://nginx.org/download/nginx-1.31.8.tar.gz"
-    source = "https://nginx.org/download/nginx-1.31.8.tar.gz"
-    source-checksum = "sha256:0652b760b3b772d2ec17b47c2fc15d9a95e6fe35cd5b877eadc1a62d9bc75af1"
-    stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/nginx/nginx_1.31.8_linux_arm64_noble_0d25f302.tgz"
-    version = "1.31.8"
-
-  [[metadata.dependencies]]
-    arch = "amd64"
-    checksum = "sha256:ae070859e71682b7302418a384994aab5c4f9c666939d11b11b391468998178f"
-    cpe = "cpe:2.3:a:nginx:nginx:1.31.8:*:*:*:*:*:*:*"
-    deprecation_date = "2027-04-30T00:00:00Z"
-    id = "nginx"
-    licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
-    name = "Nginx Server"
-    os = "linux"
-    purl = "pkg:generic/nginx@1.31.8?checksum=0652b760b3b772d2ec17b47c2fc15d9a95e6fe35cd5b877eadc1a62d9bc75af1&download_url=https://nginx.org/download/nginx-1.31.8.tar.gz"
-    source = "https://nginx.org/download/nginx-1.31.8.tar.gz"
-    source-checksum = "sha256:0652b760b3b772d2ec17b47c2fc15d9a95e6fe35cd5b877eadc1a62d9bc75af1"
-    stacks = ["io.buildpacks.stacks.resolute"]
-    uri = "https://artifacts.paketo.io/nginx/nginx_1.31.8_linux_amd64_resolute_ae070859.tgz"
-    version = "1.31.8"
-
-  [[metadata.dependencies]]
-    arch = "arm64"
-    checksum = "sha256:982660a7b53e1a9c07af65844e61d0d9b67c13bbef0163832b538aa98df2c24d"
-    cpe = "cpe:2.3:a:nginx:nginx:1.31.8:*:*:*:*:*:*:*"
-    deprecation_date = "2027-04-30T00:00:00Z"
-    id = "nginx"
-    licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
-    name = "Nginx Server"
-    os = "linux"
-    purl = "pkg:generic/nginx@1.31.8?checksum=0652b760b3b772d2ec17b47c2fc15d9a95e6fe35cd5b877eadc1a62d9bc75af1&download_url=https://nginx.org/download/nginx-1.31.8.tar.gz"
-    source = "https://nginx.org/download/nginx-1.31.8.tar.gz"
-    source-checksum = "sha256:0652b760b3b772d2ec17b47c2fc15d9a95e6fe35cd5b877eadc1a62d9bc75af1"
-    stacks = ["io.buildpacks.stacks.resolute"]
-    uri = "https://artifacts.paketo.io/nginx/nginx_1.31.8_linux_arm64_resolute_982660a7.tgz"
-    version = "1.31.8"
-
-  [[metadata.dependencies]]
-    arch = "amd64"
     checksum = "sha256:b20adbfff3d342e8ca25d3a29686c7e4f56763ff9a4ec3696615424ceefcc59b"
     cpe = "cpe:2.3:a:nginx:nginx:1.31.9:*:*:*:*:*:*:*"
     deprecation_date = "2027-04-30T00:00:00Z"
@@ -208,99 +112,99 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:3dfe7bb231cd6bfdc02676138b651e9ee704d2149f86c59dd99737b426db2d75"
-    cpe = "cpe:2.3:a:nginx:nginx:1.30.6:*:*:*:*:*:*:*"
+    checksum = "sha256:4d00b1e0af5b938ebb47aef8b5fcb8bd4f65a298da01c0c5e0a56cd5d2190b57"
+    cpe = "cpe:2.3:a:nginx:nginx:1.31.10:*:*:*:*:*:*:*"
     deprecation_date = "2027-04-30T00:00:00Z"
     id = "nginx"
     licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
     name = "Nginx Server"
     os = "linux"
-    purl = "pkg:generic/nginx@1.30.6?checksum=3cf46f5ed7504d460125866b7bea99fb357f31d887e2e63b35503310e9b8b6c8&download_url=https://nginx.org/download/nginx-1.30.6.tar.gz"
-    source = "https://nginx.org/download/nginx-1.30.6.tar.gz"
-    source-checksum = "sha256:3cf46f5ed7504d460125866b7bea99fb357f31d887e2e63b35503310e9b8b6c8"
+    purl = "pkg:generic/nginx@1.31.10?checksum=a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3&download_url=https://nginx.org/download/nginx-1.31.10.tar.gz"
+    source = "https://nginx.org/download/nginx-1.31.10.tar.gz"
+    source-checksum = "sha256:a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/nginx/nginx_1.30.6_linux_amd64_jammy_3dfe7bb2.tgz"
-    version = "1.30.6"
+    uri = "https://artifacts.paketo.io/nginx/nginx_1.31.10_linux_amd64_jammy_4d00b1e0.tgz"
+    version = "1.31.10"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:30995e221cf5970e8bcfbdaa5c6dd92bffe3193b01a5e8c9fc1bf5193f8c26db"
-    cpe = "cpe:2.3:a:nginx:nginx:1.30.6:*:*:*:*:*:*:*"
+    checksum = "sha256:e2cff033f7a20e2366d65bae4a9729530ab343f5424f5aeb390fafec571741be"
+    cpe = "cpe:2.3:a:nginx:nginx:1.31.10:*:*:*:*:*:*:*"
     deprecation_date = "2027-04-30T00:00:00Z"
     id = "nginx"
     licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
     name = "Nginx Server"
     os = "linux"
-    purl = "pkg:generic/nginx@1.30.6?checksum=3cf46f5ed7504d460125866b7bea99fb357f31d887e2e63b35503310e9b8b6c8&download_url=https://nginx.org/download/nginx-1.30.6.tar.gz"
-    source = "https://nginx.org/download/nginx-1.30.6.tar.gz"
-    source-checksum = "sha256:3cf46f5ed7504d460125866b7bea99fb357f31d887e2e63b35503310e9b8b6c8"
+    purl = "pkg:generic/nginx@1.31.10?checksum=a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3&download_url=https://nginx.org/download/nginx-1.31.10.tar.gz"
+    source = "https://nginx.org/download/nginx-1.31.10.tar.gz"
+    source-checksum = "sha256:a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/nginx/nginx_1.30.6_linux_arm64_jammy_30995e22.tgz"
-    version = "1.30.6"
+    uri = "https://artifacts.paketo.io/nginx/nginx_1.31.10_linux_arm64_jammy_e2cff033.tgz"
+    version = "1.31.10"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:c92bcb7caf06da2557d78a97b29b89551b2a52f69191a2cb1ecb56715c1dc7d3"
-    cpe = "cpe:2.3:a:nginx:nginx:1.30.6:*:*:*:*:*:*:*"
+    checksum = "sha256:6659e3fa33557de2bdb50027d27e08001113d6b9e514313e27a416d113af4cb6"
+    cpe = "cpe:2.3:a:nginx:nginx:1.31.10:*:*:*:*:*:*:*"
     deprecation_date = "2027-04-30T00:00:00Z"
     id = "nginx"
     licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
     name = "Nginx Server"
     os = "linux"
-    purl = "pkg:generic/nginx@1.30.6?checksum=3cf46f5ed7504d460125866b7bea99fb357f31d887e2e63b35503310e9b8b6c8&download_url=https://nginx.org/download/nginx-1.30.6.tar.gz"
-    source = "https://nginx.org/download/nginx-1.30.6.tar.gz"
-    source-checksum = "sha256:3cf46f5ed7504d460125866b7bea99fb357f31d887e2e63b35503310e9b8b6c8"
+    purl = "pkg:generic/nginx@1.31.10?checksum=a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3&download_url=https://nginx.org/download/nginx-1.31.10.tar.gz"
+    source = "https://nginx.org/download/nginx-1.31.10.tar.gz"
+    source-checksum = "sha256:a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/nginx/nginx_1.30.6_linux_amd64_noble_c92bcb7c.tgz"
-    version = "1.30.6"
+    uri = "https://artifacts.paketo.io/nginx/nginx_1.31.10_linux_amd64_noble_6659e3fa.tgz"
+    version = "1.31.10"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:1cbf299c66c89780a88ef79e574236b98361b5e8d9bbb6c5ccd1799d3af97457"
-    cpe = "cpe:2.3:a:nginx:nginx:1.30.6:*:*:*:*:*:*:*"
+    checksum = "sha256:c49c166883b214e7ef2c861ed3a77e4d9447ea911981123da5edee80c8696151"
+    cpe = "cpe:2.3:a:nginx:nginx:1.31.10:*:*:*:*:*:*:*"
     deprecation_date = "2027-04-30T00:00:00Z"
     id = "nginx"
     licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
     name = "Nginx Server"
     os = "linux"
-    purl = "pkg:generic/nginx@1.30.6?checksum=3cf46f5ed7504d460125866b7bea99fb357f31d887e2e63b35503310e9b8b6c8&download_url=https://nginx.org/download/nginx-1.30.6.tar.gz"
-    source = "https://nginx.org/download/nginx-1.30.6.tar.gz"
-    source-checksum = "sha256:3cf46f5ed7504d460125866b7bea99fb357f31d887e2e63b35503310e9b8b6c8"
+    purl = "pkg:generic/nginx@1.31.10?checksum=a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3&download_url=https://nginx.org/download/nginx-1.31.10.tar.gz"
+    source = "https://nginx.org/download/nginx-1.31.10.tar.gz"
+    source-checksum = "sha256:a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/nginx/nginx_1.30.6_linux_arm64_noble_1cbf299c.tgz"
-    version = "1.30.6"
+    uri = "https://artifacts.paketo.io/nginx/nginx_1.31.10_linux_arm64_noble_c49c1668.tgz"
+    version = "1.31.10"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:72974058307feba21f00e5a21d4c20ce244b49df99ee328e7f012c993dc90fce"
-    cpe = "cpe:2.3:a:nginx:nginx:1.30.6:*:*:*:*:*:*:*"
+    checksum = "sha256:2d0d0a4f07c4d870c921dbb9682a710b05a664deafc367e5c5328a9def7f4729"
+    cpe = "cpe:2.3:a:nginx:nginx:1.31.10:*:*:*:*:*:*:*"
     deprecation_date = "2027-04-30T00:00:00Z"
     id = "nginx"
     licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
     name = "Nginx Server"
     os = "linux"
-    purl = "pkg:generic/nginx@1.30.6?checksum=3cf46f5ed7504d460125866b7bea99fb357f31d887e2e63b35503310e9b8b6c8&download_url=https://nginx.org/download/nginx-1.30.6.tar.gz"
-    source = "https://nginx.org/download/nginx-1.30.6.tar.gz"
-    source-checksum = "sha256:3cf46f5ed7504d460125866b7bea99fb357f31d887e2e63b35503310e9b8b6c8"
+    purl = "pkg:generic/nginx@1.31.10?checksum=a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3&download_url=https://nginx.org/download/nginx-1.31.10.tar.gz"
+    source = "https://nginx.org/download/nginx-1.31.10.tar.gz"
+    source-checksum = "sha256:a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3"
     stacks = ["io.buildpacks.stacks.resolute"]
-    uri = "https://artifacts.paketo.io/nginx/nginx_1.30.6_linux_amd64_resolute_72974058.tgz"
-    version = "1.30.6"
+    uri = "https://artifacts.paketo.io/nginx/nginx_1.31.10_linux_amd64_resolute_2d0d0a4f.tgz"
+    version = "1.31.10"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:2a301a42912456aaedb16c7c47b6b1f037d141eb59832d3999b444a39189c36b"
-    cpe = "cpe:2.3:a:nginx:nginx:1.30.6:*:*:*:*:*:*:*"
+    checksum = "sha256:2b2776def25b87d80b164f935c4dd09377a3aa7757450d20b45d0595910be77e"
+    cpe = "cpe:2.3:a:nginx:nginx:1.31.10:*:*:*:*:*:*:*"
     deprecation_date = "2027-04-30T00:00:00Z"
     id = "nginx"
     licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
     name = "Nginx Server"
     os = "linux"
-    purl = "pkg:generic/nginx@1.30.6?checksum=3cf46f5ed7504d460125866b7bea99fb357f31d887e2e63b35503310e9b8b6c8&download_url=https://nginx.org/download/nginx-1.30.6.tar.gz"
-    source = "https://nginx.org/download/nginx-1.30.6.tar.gz"
-    source-checksum = "sha256:3cf46f5ed7504d460125866b7bea99fb357f31d887e2e63b35503310e9b8b6c8"
+    purl = "pkg:generic/nginx@1.31.10?checksum=a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3&download_url=https://nginx.org/download/nginx-1.31.10.tar.gz"
+    source = "https://nginx.org/download/nginx-1.31.10.tar.gz"
+    source-checksum = "sha256:a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3"
     stacks = ["io.buildpacks.stacks.resolute"]
-    uri = "https://artifacts.paketo.io/nginx/nginx_1.30.6_linux_arm64_resolute_2a301a42.tgz"
-    version = "1.30.6"
+    uri = "https://artifacts.paketo.io/nginx/nginx_1.31.10_linux_arm64_resolute_2b2776de.tgz"
+    version = "1.31.10"
 
   [[metadata.dependencies]]
     arch = "amd64"
@@ -397,6 +301,102 @@ api = "0.7"
     stacks = ["io.buildpacks.stacks.resolute"]
     uri = "https://artifacts.paketo.io/nginx/nginx_1.30.7_linux_arm64_resolute_3695b277.tgz"
     version = "1.30.7"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:e3f287a3a839879c565c89b01f9b02ae58fcbc894e00402aa31feb503bbffebd"
+    cpe = "cpe:2.3:a:nginx:nginx:1.30.8:*:*:*:*:*:*:*"
+    deprecation_date = "2027-04-30T00:00:00Z"
+    id = "nginx"
+    licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
+    name = "Nginx Server"
+    os = "linux"
+    purl = "pkg:generic/nginx@1.30.8?checksum=f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1&download_url=https://nginx.org/download/nginx-1.30.8.tar.gz"
+    source = "https://nginx.org/download/nginx-1.30.8.tar.gz"
+    source-checksum = "sha256:f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1"
+    stacks = ["io.buildpacks.stacks.jammy"]
+    uri = "https://artifacts.paketo.io/nginx/nginx_1.30.8_linux_amd64_jammy_e3f287a3.tgz"
+    version = "1.30.8"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:e85e2d6fcefaafe7e01e4e925ec94e011024ff0fb9368d3459022173eb38cf91"
+    cpe = "cpe:2.3:a:nginx:nginx:1.30.8:*:*:*:*:*:*:*"
+    deprecation_date = "2027-04-30T00:00:00Z"
+    id = "nginx"
+    licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
+    name = "Nginx Server"
+    os = "linux"
+    purl = "pkg:generic/nginx@1.30.8?checksum=f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1&download_url=https://nginx.org/download/nginx-1.30.8.tar.gz"
+    source = "https://nginx.org/download/nginx-1.30.8.tar.gz"
+    source-checksum = "sha256:f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1"
+    stacks = ["io.buildpacks.stacks.jammy"]
+    uri = "https://artifacts.paketo.io/nginx/nginx_1.30.8_linux_arm64_jammy_e85e2d6f.tgz"
+    version = "1.30.8"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:7a7e161adbbd3d3416326bc31206a5185cc92eeb79166e1d0c80935625234d1c"
+    cpe = "cpe:2.3:a:nginx:nginx:1.30.8:*:*:*:*:*:*:*"
+    deprecation_date = "2027-04-30T00:00:00Z"
+    id = "nginx"
+    licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
+    name = "Nginx Server"
+    os = "linux"
+    purl = "pkg:generic/nginx@1.30.8?checksum=f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1&download_url=https://nginx.org/download/nginx-1.30.8.tar.gz"
+    source = "https://nginx.org/download/nginx-1.30.8.tar.gz"
+    source-checksum = "sha256:f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1"
+    stacks = ["io.buildpacks.stacks.noble"]
+    uri = "https://artifacts.paketo.io/nginx/nginx_1.30.8_linux_amd64_noble_7a7e161a.tgz"
+    version = "1.30.8"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:94ac6f9cda8725760cdf66adee2ddb343fa6f9bf025a362abf64127abd0a234c"
+    cpe = "cpe:2.3:a:nginx:nginx:1.30.8:*:*:*:*:*:*:*"
+    deprecation_date = "2027-04-30T00:00:00Z"
+    id = "nginx"
+    licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
+    name = "Nginx Server"
+    os = "linux"
+    purl = "pkg:generic/nginx@1.30.8?checksum=f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1&download_url=https://nginx.org/download/nginx-1.30.8.tar.gz"
+    source = "https://nginx.org/download/nginx-1.30.8.tar.gz"
+    source-checksum = "sha256:f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1"
+    stacks = ["io.buildpacks.stacks.noble"]
+    uri = "https://artifacts.paketo.io/nginx/nginx_1.30.8_linux_arm64_noble_94ac6f9c.tgz"
+    version = "1.30.8"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:f3f8259404f38775d00df2d589bf91b7b4593ef5bc64e842db824baa20eaa7a3"
+    cpe = "cpe:2.3:a:nginx:nginx:1.30.8:*:*:*:*:*:*:*"
+    deprecation_date = "2027-04-30T00:00:00Z"
+    id = "nginx"
+    licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
+    name = "Nginx Server"
+    os = "linux"
+    purl = "pkg:generic/nginx@1.30.8?checksum=f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1&download_url=https://nginx.org/download/nginx-1.30.8.tar.gz"
+    source = "https://nginx.org/download/nginx-1.30.8.tar.gz"
+    source-checksum = "sha256:f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/nginx/nginx_1.30.8_linux_amd64_resolute_f3f82594.tgz"
+    version = "1.30.8"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:088621fd4d24c89d4127f3ac4525a43e696ab558e6761d8b964fad1f9846e1b9"
+    cpe = "cpe:2.3:a:nginx:nginx:1.30.8:*:*:*:*:*:*:*"
+    deprecation_date = "2027-04-30T00:00:00Z"
+    id = "nginx"
+    licenses = ["BSD-2-Clause", "BSD-2-Clause-NetBSD"]
+    name = "Nginx Server"
+    os = "linux"
+    purl = "pkg:generic/nginx@1.30.8?checksum=f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1&download_url=https://nginx.org/download/nginx-1.30.8.tar.gz"
+    source = "https://nginx.org/download/nginx-1.30.8.tar.gz"
+    source-checksum = "sha256:f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/nginx/nginx_1.30.8_linux_arm64_resolute_088621fd.tgz"
+    version = "1.30.8"
 
   [[metadata.dependency-constraints]]
     constraint = "1.31.*"
